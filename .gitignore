@@ -1,3 +1,6 @@
-.idea
-venv
-Twisted-20.3.0-cp39-cp39-win_amd64.whl
+venv/
+__pycache__/
+*.sqlite3
+*.pyc
+media/
+staticfiles/
